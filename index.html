@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title> Basal Software | Ebubekir BASAL | Full Stack Geliştirici - Web, Mobil & Python Çözümleri</title>
+    <meta name="description" content="Ebubekir BASAL (Basal Software): 5+ yıllık deneyime sahip Full Stack Developer. Modern Web Siteleri, React Native Mobil Uygulamalar ve Python Otomasyon/Backend sistemleri. Projenizi hayata geçirelim.">
+    <meta name="keywords" content="Full Stack Developer, Web Geliştirme, Mobil Uygulama, React Native, Python, Otomasyon, Ebubekir BASAL, Basal Software">
+    
+    <meta property="og:title" content="Basal Software| Ebubekir BASAL Full Stack Geliştirici">
+    <meta property="og:description" content="Web, Mobil ve Python Çözümleri için 5+ yıllık deneyime sahip yazılım geliştirici.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://www.basalsoft.com/"> <meta property="og:image" content="[SOSYAL MEDYA İÇİN LOGO/GÖRSEL URL'si]"> <link rel="apple-touch-icon" sizes="57x57" href="icons/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="icons/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="icons/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="icons/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="icons/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="icons/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="icons/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="icons/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="icons/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="icons/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+<link rel="manifest" href="icons/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="icons/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> 
+ <link rel="stylesheet" type="text/css" href="style.css">
+  <script src="script.js" defer></script>
+<meta property="og:image" content="https://www.basalsoft.com/foto/og.png"> 
+ 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+
+ 
+
+
+    <div id="scrollProgress"></div>
+
+    <a href="#main-content" class="visually-hidden skip-link">Skip to main content</a>
+     
+
+    <nav id="navbar">
+        <a href="#home" class="logo">
+            <div class="logo glass-logo">
+            <img src="foto/ebb.png" alt="Basal Software Logo - Home">
+            <span class="logo-text visually-hidden">BASAL SOFTWARE</span>
+            </div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home" data-lang="menu_home" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#services" data-lang="menu_services" onclick="toggleMenu()">Services</a></li>
+            <li><a href="#about" data-lang="menu_about" onclick="toggleMenu()">About</a></li>
+            <li><a href="#contact" data-lang="menu_contact" onclick="toggleMenu()">Contact</a></li>
+</ul>
+ 
+
+        <div class="nav-right">
+            <button class="lang-btn" onclick="switchLanguage()">TR / EN</button>
+            <button class="toggle-btn" id="modeToggle" aria-label="Toggle Dark/Light Mode">
+                <i class="fas fa-moon" id="modeIcon"></i>
+            </button>
+            <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle Mobile Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+        <section id="home" class="hero">
+  <div class="hero-slider">
+
+    <div class="hero-slide active" style="--bg:url('foto/arka.png')"></div>
+    <div class="hero-slide" style="--bg:url('foto/arka2.png')"></div>
+    <div class="hero-slide" style="--bg:url('foto/arka3.png')"></div>
+    <div class="hero-slide" style="--bg:url('foto/arka4.png')"></div>
+    <div class="hero-slide" style="--bg:url('foto/arka5.png')"></div>
+
+  </div>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1 class="hero-title" data-lang="hero_title">
+  Modern <span class="highlight">Full Stack</span><br>
+  Software Solutions
+</h1>
+
+<p class="hero-role" data-lang="hero_role">
+  Web • Mobile • Java • Python
+</p>
+
+<a href="#services" class="btn" data-lang="hero_cta">
+  What I Do?
+</a>
+
+</section>
+
+
+        <section id="services">
+            <h2 data-lang="services_title">My Services</h2>
+            <div class="services-container">
+                <div class="service-card">
+                    <i class="fas fa-code service-icon"></i>
+                    <h3 data-lang="serv_web_title">Web Development</h3>
+                    <p data-lang="serv_web_desc">I design modern, fast and responsive websites using HTML5, CSS3 and JavaScript.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fab fa-react service-icon"></i>
+                    <h3 data-lang="serv_mobile_title">Mobile App</h3>
+                    <p data-lang="serv_mobile_desc">I develop high-performance mobile applications compatible with iOS and Android using React Native.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fab fa-python service-icon"></i>
+                    <h3 data-lang="serv_python_title">Python & Automation</h3>
+                    <p data-lang="serv_python_desc">I build data analysis tools, automation bots, and robust backend systems using Python.</p>
+                </div>
+                <div class="service-card">
+                 <i class="fab fa-java service-icon"></i>
+                 <h3 data-lang="serv_java_title">Java</h3>
+                 <p data-lang="serv_java_desc">I develop scalable, high-performance enterprise applications and microservices using Java.</p>
+</div>
+            </div>
+        </section>
+        
+        <section id="about">
+            <h2 data-lang="about_title">Professional Summary</h2>
+            <div class="about-card">
+                <div class="cv-header">
+                    <h3 data-lang="cv_intro_title">Software Developer & Full Stack Specialist</h3>
+                    <p data-lang="cv_intro_text">
+                                        I am a Full Stack Software Developer with over 5+ years of professional experience, specializing in building modern web applications, mobile solutions, and scalable backend systems.
+                I focus on delivering high-performance, secure, and user-centered digital products that create real business value.
+
+                On the frontend, I design modern and responsive interfaces using HTML5, CSS3, JavaScript, and React Native.
+                On the backend and automation side, I develop robust and scalable systems with Python and Java, ensuring reliability and performance at enterprise level.
+
+                I have hands-on experience working on projects of various scales, from individual startups to corporate-level applications, translating business requirements into efficient technical solutions.
+                Beyond coding, I bring strong skills in problem-solving, analytical thinking, and end-to-end project ownership.
+
+                My goal is not just to write code, but to build digital solutions that drive growth and long-term success.
+                                    </p>
+                </div>
+
+                <div class="cv-section-title" data-lang="cv_skills_title">TEKNİK YETKİNLİKLER</div>
+                <div class="skills-grid">
+                    <div class="skill-item"><i class="fab fa-html5"></i><span>HTML5 & CSS3</span></div>
+                    <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                    <div class="skill-item"><i class="fab fa-react"></i><span>React Native</span></div>
+                    <div class="skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+                    <div class="skill-item"><i class="fab fa-java"></i><span>Java</span></div>
+                </div>
+                </div>
+        </section>
+
+
+ 
+
+ 
+
+<section id="tech">
+ <h2 data-lang="tech_title"></h2>
+
+  <div class="skills-grid">
+    <div class="skill-item"><i class="fab fa-html5"></i><span>HTML</span></div>
+    <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+    <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+    <div class="skill-item"><i class="fab fa-react"></i><span>React</span></div>
+    <div class="skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+    <div class="skill-item"><i class="fab fa-java"></i><span>Java</span></div>
+    <div class="skill-item"><i class="fas fa-database"></i><span>SQL</span></div>
+    <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+  </div>
+</section>
+ 
+
+        <section id="contact">
+            <h2 data-lang="contact_title">Get in Touch</h2>
+            <p data-lang="contact_desc">I am here to bring your projects to life.</p>
+            
+            <div class="form-container">
+                <form action="#" method="POST"> 
+                    <label for="name" class="visually-hidden">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required data-lang="contact_name_placeholder">
+                    
+                    <label for="email" class="visually-hidden">Your Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email Address" required data-lang="contact_email_placeholder">
+                    
+                    <label for="subject" class="visually-hidden">Select Service</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected data-lang="select_subject_placeholder">Select Service</option>
+                        <option value="web_dev" data-lang="select_web_dev">Web Development</option>
+                        <option value="mobile_app" data-lang="select_mobile_app">Mobile App</option>
+                        <option value="automation" data-lang="select_automation">Python & Automation</option>
+                        <option value="java-backend">Java Development</option>
+
+                    </select>
+                    
+                    <label for="message" class="visually-hidden">Your Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Your Message" required data-lang="contact_message_placeholder"></textarea>
+                    
+                    <button type="submit" class="submit-btn" data-lang="contact_btn">SEND</button>
+                </form>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://linkedin.com" target="_blank" class="social-icon linkedin" aria-label="LinkedIn Account"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/basalsoftware/" target="_blank" class="social-icon instagram" aria-label="Instagram Account"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/905394100929" target="_blank" class="social-icon whatsapp" aria-label="WhatsApp Contact"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:info@basalsoft.com" class="social-icon mail" aria-label="Send Email"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+905394100929" class="social-icon phone" aria-label="Call Phone"><i class="fas fa-phone"></i></a>
+            </div>
+        </section>
+    </main>
+    
+
+
+
+
+
+    <a href="https://wa.me/905394100929" target="_blank" class="fixed-contact-button fixed-whatsapp" aria-label="Quick WhatsApp Contact"><i class="fab fa-whatsapp"></i></a>
+    <a href="mailto:info@basalsoft.com" class="fixed-contact-button fixed-mail" aria-label="Quick Email Send"><i class="fas fa-envelope"></i></a>
+
+    <footer id="footer">
+        &copy; 2025 Basal Software | Ebubekir BASAL. All rights reserved.
+    </footer>
+  
+
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+ 
+</body>
+</html>
